@@ -1,0 +1,6 @@
+[submodule "server"]
+	path = server
+	url = https://github.com/788j/SERVER.git
+[submodule "app"]
+	path = app
+	url = https://github.com/788j/APP-S.git
